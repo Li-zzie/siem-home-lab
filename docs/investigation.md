@@ -1,8 +1,8 @@
-\# Authentication Investigation
+# Authentication Investigation
 
 
 
-\## Initial authentication activity
+## Initial authentication activity
 
 
 
@@ -36,9 +36,9 @@ index=main sourcetype=linux\_secure "authentication failure"
 
 The results showed:
 
-\- `gdm-password`: 3 failures
+- `gdm-password`: 3 failures
 
-\- `sudo`: 1 failure
+- `sudo`: 1 failure
 
 
 
@@ -46,7 +46,7 @@ The `rhost` field was empty in these events, so no remote host address was recor
 
 
 
-\## Successful session activity
+## Successful session activity
 
 
 
@@ -72,29 +72,18 @@ The results included graphical login activity, `sudo` and `pkexec` sessions, as 
 
 
 
-\## SSH authentication activity
-
+## SSH authentication activity
 
 
 After enabling SSH on Ubuntu, I generated controlled failed login attempts by connecting to `localhost` using the invalid username `wronguser`.
 
-
-
 The resulting events included:
-
-\- Invalid user messages
-
-\- PAM authentication failures
-
-\- Failed password events
-
-\- Authentication timeout events
-
-
+- Invalid user messages
+- PAM authentication failures
+- Failed password events
+- Authentication timeout events
 
 I extracted the username and source IP address using:
-
-
 
 ```spl
 
@@ -110,5 +99,4 @@ index=main sourcetype=linux\_secure "Failed password"
 
 
 
-The results showed `wronguser` with six failed attempts from `127.0.0.1`.
-
+The results showed `wronguser` with six failed attempts from `127.0.0.1`
