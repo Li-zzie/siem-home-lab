@@ -85,7 +85,7 @@ I also created a dashboard called SSH Security Monitoring, containing four panel
 
 - SSH detection and monitoring
 
-> 💗  \*\*A little work in progress\*\*
+> 💗  **A little work in progress**
 
 >
 
