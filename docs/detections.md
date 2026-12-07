@@ -1,8 +1,8 @@
-\# SSH Detection and Monitoring
+# SSH Detection and Monitoring
 
 
 
-\## Failed SSH login detection
+## Failed SSH login detection
 
 
 
@@ -30,7 +30,7 @@ The detection uses a threshold of five or more failed password attempts from the
 
 
 
-\## Testing the detection
+## Testing the detection
 
 
 
@@ -42,11 +42,11 @@ The search returned six failed attempts from `127.0.0.1`. This included the firs
 
 
 
-\## SSH monitoring dashboard
+## SSH monitoring dashboard
 
 
 
-I created a Splunk dashboard called \*\*SSH Security Monitoring\*\* to display the authentication activity being collected.
+I created a Splunk dashboard called **SSH Security Monitoring** to display the authentication activity being collected.
 
 
 
@@ -54,13 +54,13 @@ The dashboard contains four panels:
 
 
 
-\- \*\*Total failed SSH logins\*\* - displays the total number of failed SSH login events.
+- **Total failed SSH logins** - displays the total number of failed SSH login events.
 
-\- \*\*Failed SSH logins over time\*\* - shows how failed attempts change over time.
+- **Failed SSH logins over time** - shows how failed attempts change over time.
 
-\- \*\*SSH failures by source IP\*\* - displays failed login counts grouped by source IP address.
+- **SSH failures by source IP** - displays failed login counts grouped by source IP address.
 
-\- \*\*Failed logins by IP and username\*\* - breaks down failed attempts by both source IP and username.
+- **Failed logins by IP and username** - breaks down failed attempts by both source IP and username.
 
 
 
@@ -68,11 +68,11 @@ Screenshot: `../screenshots/dashboard-overview.png`
 
 
 
-\## Scheduled alert
+## Scheduled alert
 
 
 
-I created a scheduled alert called \*\*SSH - Repeated Failed Login Attempts\*\*, using the repeated failed-login detection search.
+I created a scheduled alert called **SSH - Repeated Failed Login Attempts**, using the repeated failed-login detection search.
 
 
 
@@ -80,11 +80,11 @@ Alert configuration:
 
 
 
-\- \*\*Schedule:\*\* Every 5 minutes
+- **Schedule:** Every 5 minutes
 
-\- \*\*Trigger condition:\*\* Number of results is greater than zero
+- **Trigger condition:** Number of results is greater than zero
 
-\- \*\*Threshold:\*\* Five or more failed SSH attempts from the same source IP
+- **Threshold:** Five or more failed SSH attempts from the same source IP
 
 
 
