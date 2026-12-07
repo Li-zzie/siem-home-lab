@@ -1,8 +1,8 @@
-\# SIEM Home Lab
+# SIEM Home Lab
 
 
 
-\## Project overview
+## Project overview
 
 
 
