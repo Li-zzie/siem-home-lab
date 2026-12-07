@@ -69,21 +69,17 @@ I also created a dashboard called SSH Security Monitoring, containing four panel
 
 
 ## Screenshots
-
 - SSH Security Monitoring dashboard
-
 - SSH detection search
-
 - Triggered alert
 
 
 ## Project documentation
-
 - Lab setup
-
 - Authentication investigation
-
 - SSH detection and monitoring
+
+
 
 > 💗  **A little work in progress**
 
