@@ -1,0 +1,5 @@
+index=main sourcetype=linux_secure "Failed password"
+| rex "Failed password for (invalid user )?(?<username>\S+) from (?<source_ip>\S+)"
+| stats count as failed_attempts by source_ip
+| where failed_attempts >= 5
+| sort -failed_attempts

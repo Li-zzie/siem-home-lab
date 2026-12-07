@@ -1,0 +1,5 @@
+index=main sourcetype=linux_secure "authentication failure"
+| rex "pam_unix\((?<auth_process>[^:]+):auth\)"
+| rex "user=(?<username>\S+)"
+| stats count by username auth_process
+| sort -count

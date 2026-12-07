@@ -1,0 +1,4 @@
+index=main sourcetype=linux_secure "session opened"
+| search "splunk"
+| table _time _raw
+| sort _time

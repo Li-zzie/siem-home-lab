@@ -1,0 +1,1 @@
+index=main sourcetype=linux_secure ("authentication failure" OR "Failed password" OR "FAILED")
